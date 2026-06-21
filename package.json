@@ -1,0 +1,5 @@
+{
+  "name": "farm-esp32",
+  "version": "1.0.0",
+  "description": "Farm project - ESP32 code is in sensor.ino, run server for the backend"
+}
